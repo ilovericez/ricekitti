@@ -11,3 +11,7 @@
   <img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
 </p>
+
+### 🤖 Token activity
+
+<img src="./token-activity.svg" alt="AI token activity heatmap" width="100%" />
